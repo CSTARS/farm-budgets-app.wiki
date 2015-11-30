@@ -42,6 +42,10 @@ Every budget and material as a list of locations.  This will look something like
 
 The list of authorities for the budget and a budgets operations is always broken down by location.  So you can always see who is backing the data and where the data is for.
 
+# Units
+
+All units need to be specified in [THE UNIFIED CODE FOR UNITS OF MEASURE](http://unitsofmeasure.org) or UCUM.  A complete list of unit formats and descriptions can be found [here](http://unitsofmeasure.org/ucum.html).
+
 # Sources
 
 All materials allow you to provide source information.  Please do!  Links, descriptions, anything.  Let people know where the data came from!  The source information can use [markdown formatting](https://help.github.com/articles/markdown-basics/).
