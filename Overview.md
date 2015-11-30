@@ -1,4 +1,4 @@
-Welcome to the farm-budgets-app wiki!
+Welcome to the farm-budgets-app!
 
 # Budget Overview
 
@@ -12,23 +12,23 @@ Budgets have three things
  - Operations
  - Material List
 
-Operations contain a list of materials as well as a schedule.  The budget is calculated by totaling all materials in a operations x number of times the operation is scheduled.  Then summing all of the operations.  Operations are unique to a budget, so they cannot be shared from one budget to another.  However, you can create a reference budget which will use all of the same operations as the reference (parent) budget, but allows you to change the the materials.  This is good for creating the same budget in different locations.
+Operations contain a list of materials as well as a schedule.  The budget is calculated by (totaling all materials in an operations) X (number of times the operation is scheduled).  Then summing all of the operations.  Operations are unique to a budget, so they cannot be shared from one budget to another.  However, you can create a reference budget which will use all of the same operations as the reference (parent) budget, but allows you to change the the materials.  This is good for creating the same budget in different locations.
 
 The materials list is, as it says, a list of materials.  Operations define their require material by name.  The budget then looks for a material in the materials list with this same name.  This soft linking allows for the swapping and sharing of materials between budgets.   Materials can be simple, having a price and units or complex, having a list of other materials.
 
 # Materials
 
-Materials allows have the following three things:
+Materials always have the following three things:
  - name
  - authority
  - location
-And while budgets have a list of materials they use, materials are not tided to a budget.  So when a user creates a new material for a budget, any other budget, by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs.
+And while budgets have a list of materials they are using, materials are not tided to a budget.  So when a user creates a new material for a budget, any other budget, by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs to avoid duplication.
 
-Complex materials are a list of other materials.  Complex materials can have other complex materials in their materials list.  When you add a material to a complex materials list, you need to include the amount of the required material need to perform the complex material.  Ex: If the complex material is a tractor and is described pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'ing.
+Complex materials are a list of other materials.  Complex materials can have other complex materials in their materials list.  When you add a material to a complex materials list, you need to include the amount of the required material need to perform the complex material.  Ex: If the complex material is a tractor and is defined pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'in.
 
 # Authorities
 
-All budgets and materials have authorities.  These authorities are shown throughout the application so a user knows who's data is being represented in a budget.  You must be a member of an authority to change any budget or material owned by that authority. Basic access control.  However a budget can contain any number of other authorities materials.  A list of what authorities are being used at what locations is provided on the overview page.
+All budgets and materials have authorities.  These authorities are shown throughout the application so a user knows who's backing the data being represented in a budget.  You must be a member of an authority to change any budget or material owned by that authority. Basic access control.  However a budget can use any number of other authorities materials.  A list of what authorities are being used at what locations is provided on the overview page of a budget.
 
 If you do not belong to an authority, you can always set yourself (your username) as the authority.  You will always see your username in the dropdown list of available authorities.  You can also clone any budget you don't have access to if you wish to make changes.
 
@@ -38,7 +38,7 @@ To become a member of an authority, you must be added by someone already in the 
 
 # Locations
 
-Every budget and material as a list of locations.  This will look something like: 'California', 'Davis', '95616'.  The user is free to provide any location information they wish.  These location parts can be used to help people understand where the data is for.  Let's say you need labor for davis, but don't have any data for davis, you may search see there is a labor provided for California by a different authority.  You can then use this labor and update later, when more accurate data is available.
+Every budget and material as a list of locations.  This will look something like: 'California', 'Davis', '95616'.  The user is free to provide any location information they wish.  These location parts can be used to help people understand where the data is for.  Let's say you need labor for Davis CA, but don't have any data for Davis, you may search and see there is a labor provided for 'California' by a different authority.  You can then use this labor and update later, when more accurate data is available.
 
 The list of used authorities is always broken down by location.  So you can always see who is backing the data and where the data is for.
 
@@ -46,11 +46,19 @@ The list of used authorities is always broken down by location.  So you can alwa
 
 All materials allow you to provide source information.  Please do!  Links, descriptions, anything.  Let people know where the data came from!
 
+# Login
+
+Currently a Google account is required to login to the farm budgets app.  If you don't have an farm budgets account associated with your Google account, you will be redirect to the account creation page on login.  Here you will create a farm budgets username.  Once you have a username you will be allowed to login to the farm budgets application.
+
 # Saving Information
 
-By default, all information is saved locally to your browser.  Material changes will always try to save back to the server when you click 'save' in the popup window.  Budgets changes, changing budget metadata or operations, do not automatically save back to the server.  You will see a button at the top to save the budget back to the server.  There will be a notification in the bottom right of the screen as well.
+By default, all information is saved locally to your browser.  Material changes will always try to save back to the server when you click 'save' in the material editor window.  Budgets changes, changing budget metadata or operations, do not automatically save back to the server.  You will see a button at the top to save the budget updates back to the server.  There will be a notification in the bottom right of the screen as well.
 
-When you have unsaved changes to a budget, the save button as a small down arrow to the right of it.  This arrow has more options including
+When you have unsaved changes to a budget, the save button has a small down arrow to the right of it.  This arrow has more options including
  - Save
  - Save As New Budget
  - Discard all changes
+
+# Reporting Bugs/Issues
+
+Please report all bugs here: https://github.com/CSTARS/farm-budgets-app/issues
