@@ -25,7 +25,7 @@ Materials always have the following three things:
 
 And while budgets have a list of materials they are using, materials are not tied to a budget.  So when a user creates a new material for a budget, any other budget, owned by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs and you trust the authority, to avoid duplication.
 
-Complex materials are a list of other required materials.  Complex materials can have other complex materials in their required materials list.  When you add a material to a complex materials list, you need to include the amount of the required material need to perform the complex material.  Example: If the complex material is a tractor and is defined pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'in.
+Complex materials are a list of other required materials.  Complex materials can have other complex materials in their required materials list.  When you add a material to a complex materials list, you need to include the amount of the required material needed to perform the complex material.  Example: If the complex material is a tractor and is defined pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'in.
 
 # Authorities
 
@@ -39,7 +39,7 @@ To become a member of an authority, you must be added by someone already in the 
 
 # Locations
 
-Every budget and material as a list of locations.  This will look something like: 'California', 'Davis', '95616'.  The user is free to provide any location information they wish.  These location parts can be used to help people understand where the data is for.  Let's say you need labor for Davis CA, but don't have any data for Davis, you may search and see there is a labor material provided for 'California' by a different authority.  You can then use this labor and update later, when more accurate data is available.
+Every budget and material has a list of locations.  This will look something like: 'California', 'Davis', '95616'.  The user is free to provide any location information they wish.  These location parts can be used to help people understand where the data is for.  Let's say you need labor for Davis CA, but don't have any data for Davis, you may search and see there is a labor material provided for 'California' by a different authority.  You can then use this labor and update later, when more accurate data is available.
 
 The list of authorities for the budget and a budgets operations is always broken down by location.  So you can always see who is backing the data and where the data is for.
 
