@@ -23,7 +23,7 @@ Materials always have the following three things:
  - authority
  - location
 
-And while budgets have a list of materials they are using, materials are not tied to a budget.  So when a user creates a new material for a budget, any other budget, owned by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs to avoid duplication.
+And while budgets have a list of materials they are using, materials are not tied to a budget.  So when a user creates a new material for a budget, any other budget, owned by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs and you trust the authority, to avoid duplication.
 
 Complex materials are a list of other required materials.  Complex materials can have other complex materials in their required materials list.  When you add a material to a complex materials list, you need to include the amount of the required material need to perform the complex material.  Example: If the complex material is a tractor and is defined pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'in.
 
