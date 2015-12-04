@@ -14,7 +14,7 @@ Budgets have three things
 
 Operations contain a list of materials as well as a schedule.  The budget is calculated by (totaling all materials in a operation) X (number of times the operation is scheduled).  Then summing all of the operations.  Operations are unique to a budget, so they cannot be shared from one budget to another.  However, you can create a reference budget which will use all of the same operations as the reference (parent) budget, but allows you to change the materials.  Reference budgets are good for creating the same budget in different locations.
 
-The materials list is, as it says, a list of materials.  Operations define their require material by name.  The budget then looks for a material in the materials list with this same name.  This soft linking allows for the swapping and sharing of materials between budgets.   Materials can be simple, having a price and units or complex, having a list of other materials.
+The materials list is, as it says, is a list of materials.  Operations define their require material by name.  The budget then looks for a material in the materials list with this same name.  This soft linking allows for the swapping and sharing of materials between budgets.   Materials can be simple, having a price and units or complex, having a list of other materials.
 
 # Materials
 
@@ -22,6 +22,7 @@ Materials always have the following three things:
  - name
  - authority
  - location
+
 And while budgets have a list of materials they are using, materials are not tied to a budget.  So when a user creates a new material for a budget, any other budget, owned by any other authority can use that material.  When creating a new budget you should always look to import an existing material first if one meets your needs to avoid duplication.
 
 Complex materials are a list of other required materials.  Complex materials can have other complex materials in their required materials list.  When you add a material to a complex materials list, you need to include the amount of the required material need to perform the complex material.  Example: If the complex material is a tractor and is defined pre acre and has a required material labor which is defined per hour, you need to define how many hours of labor you need per acre of tractor'in.
